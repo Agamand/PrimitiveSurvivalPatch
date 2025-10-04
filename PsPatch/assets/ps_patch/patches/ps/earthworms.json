@@ -1,0 +1,30 @@
+[
+  {
+    "file": "primitivesurvival:entities/land/earthworm.json",
+    "side": "server",
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "worm-nut-generator"
+    }
+  },
+  {
+    "file": "primitivesurvival:entities/land/earthworm.json",
+    "side": "server",
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "worm-escape"
+    }
+
+  },
+  {
+    "file": "primitivesurvival:entities/land/earthworm.json",
+    "op": "add",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "worm-escape"
+    }
+
+  }
+]
