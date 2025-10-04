@@ -6,9 +6,9 @@
     "Agamand"
   ],
   "description": "Make worms more determinist and configurable",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "dependencies": {
-    "game": "1.20.0",
+    "game": "1.21.1",
     "primitivesurvival": ""
   }
 }
